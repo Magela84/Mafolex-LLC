@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /mafolex-leads
+
+Sitemap: https://mafolex.com/sitemap.xml
